@@ -26,4 +26,3 @@ MS AI Student @ UMD | AI Engineer building data driven applications, predictive 
 
 ## Contact
 - LinkedIn: https://linkedin.com/in/moataz-saadeldin-788485166  
-- YouTube: https://www.youtube.com/@moataz19888 
