@@ -40,11 +40,3 @@ https://github.com/moatazsaad/autonomous-market-competitive-intelligence-ai-syst
 Retrieval-based AI assistant for document search and question answering using embeddings and LLMs.
 
 https://github.com/moatazsaad/hr-rag-system
-
-## Areas of Interest
-
-Procurement Analytics • Supply Chain Analytics • Business Intelligence • Predictive Analytics • AI-Powered Business Automation
-
-## Contact
-
-- **LinkedIn:** https://linkedin.com/in/moataz-saadeldin-788485166
