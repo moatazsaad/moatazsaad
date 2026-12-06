@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Moataz Saadeldin, Procurement Engineer and AI tool builder. 14+ years in procurement and project finance, from natural gas to data centers. Career: Procurement Lead at GASCO 2011–2017, Project Finance Manager at GASCO 2018–2025, Procurement Engineer in data center construction since 2026, M.S. Artificial Intelligence at the University of Maryland.">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Moataz Saadeldin, M.S. in Artificial Intelligence and Procurement Engineer. I build AI systems: agents, RAG, Transformers and computer vision, backed by 14+ years in procurement and project finance. Career: Procurement Lead at GASCO 2011–2017, Project Finance Manager at GASCO 2018–2025, Procurement Engineer in data center construction since 2026, M.S. Artificial Intelligence at the University of Maryland.">
 </p>
 
 <p align="center">
@@ -8,21 +8,37 @@
   <a href="https://aiops.moatazai.com"><img src="https://img.shields.io/badge/Live_demo-AI_Ops_Agent-2DD4BF?style=for-the-badge&logo=rocket&logoColor=0B1220" alt="Live demo of the AI Operations Agent"></a>
 </p>
 
-I buy electrical materials and equipment for a hyperscale data center project. Before that I spent 14 years at GASCO, Egypt's natural gas company: 7 years running procurement, then 7 years in project finance.
+I build AI systems: agents that call tools, retrieval (RAG) with measured accuracy, Transformer models, computer vision and NLP. Then I put them to work on real problems, in production style, with tests, evaluation and deployment.
 
-When a step in my job was slow or error-prone, I built a tool for it. I built five of them alongside my regular work and shared them with my team. I'm also finishing an M.S. in Artificial Intelligence at the University of Maryland with a 3.91 GPA, while working full-time.
+I completed an **M.S. in Artificial Intelligence at the University of Maryland with a 3.91 GPA**, while working full-time. Before AI, I spent 14 years at GASCO, Egypt's natural gas company: 7 years running procurement, then 7 years in project finance. Today I buy electrical materials and equipment for a hyperscale data center project, and I build AI and data tools for that work on my own initiative.
 
 <p align="center">
-  <img src="./assets/readme/stats.svg" width="100%" alt="14+ years in procurement and project finance. 5 tools built for my team alongside my day job. 3 open-source AI projects with measured results. 3.91 GPA in the M.S. AI at UMD while working full-time.">
+  <img src="./assets/readme/stats.svg" width="100%" alt="14+ years in procurement and project finance. 5 AI and data tools I designed and built at work. 3 open-source AI projects with measured results. 3.91 GPA, M.S. AI at UMD, completed while working full-time.">
 </p>
 
 <br>
 
 <p align="center">
-  <img src="./assets/readme/section-work.svg" width="100%" alt="LN 01: Built at work">
+  <img src="./assets/readme/section-projects.svg" width="100%" alt="LN 01: What I build with AI">
 </p>
 
-Every tool below started as a real problem on my desk. The code stays private because it runs on company data, but here is what each one does and why I built it.
+| What I can build | Proof you can open |
+|---|---|
+| **AI agents with tool use** | **[AI Operations Agent](https://github.com/moatazsaad/ai-operations-automation-agent):** an agent (OpenAI Agents SDK, open-weight gpt-oss-20b) answers questions by calling SQL tools over MCP, so every number comes from the database, never the model. Slack bot, Next.js dashboard, human approval before any report is sent. Tested in CI. [Live demo](https://aiops.moatazai.com) |
+| **RAG with measured retrieval** | **[Legal AI Assistant](https://github.com/moatazsaad/legal-ai-assistant):** semantic search over contract clauses, then an answer written only from them. **Recall@3 0.95, MRR@5 0.925**, reproduced from a clean install. Docker, Kubernetes on GKE, AWS EC2 |
+| **Transformers, from the inside** | **[Weather Text Transformer](https://github.com/moatazsaad/weather-text-transformer):** encoder-decoder with self- and cross-attention that writes tomorrow's forecast as a sentence, compared honestly against naive baselines (it wins on cloud conditions, not on temperature) |
+| **NLP fine-tuning and data quality** | **[TerpLoad](https://github.com/moatazsaad/msml641-project)** (co-built; I owned the product side): audited AI-generated training labels, corrected **493**, retrained DistilBERT for course-workload prediction |
+| **Computer vision** | **[Face Verification](https://github.com/moatazsaad/face-verification)** (co-built): InsightFace embeddings, threshold calibration, CLI, Docker, load testing. Plus [brain tumor segmentation](https://github.com/moatazsaad/data-science-projects/tree/main/Brain%20Tumor%20Detection%20and%20Segmentation) and [chest X-ray classification](https://github.com/moatazsaad/data-science-projects/tree/main/Chest%20X-Ray%20Disease%20Classification) |
+| **Private, local LLMs** | Open-weight models run on my own machine through Ollama, so sensitive documents never leave it (used in my work tools below) |
+| **Time series and classical ML** | [ARIMA / SARIMAX](https://github.com/moatazsaad/data-science-projects/tree/main/Revenue%20Forecasting%20ARIMA-SARIMA-SARIMAX), [Prophet](https://github.com/moatazsaad/data-science-projects/tree/main/Prophet%20Time%20Series%20Forecasting), [LSTM](https://github.com/moatazsaad/data-science-projects/tree/main/Sunspots%20Prediction%20Using%20LSTM%20Model), [customer segmentation](https://github.com/moatazsaad/customer-segmentation-recommendation). More in [data-science-projects](https://github.com/moatazsaad/data-science-projects) and [llm-engineering-projects](https://github.com/moatazsaad/llm-engineering-projects) |
+
+<br>
+
+<p align="center">
+  <img src="./assets/readme/section-work.svg" width="100%" alt="LN 02: Built at work">
+</p>
+
+I designed, built and maintain these on my own initiative, alongside my day job. Each started as a real problem on my desk. The code stays private because it runs on company data, but here is what each one does and why I built it.
 
 <p align="center">
   <img src="./assets/readme/workflow.svg" width="100%" alt="One purchase, five checks, each one a tool I built: 1 check stock with Warehouse Smart Search, 2 check the spec with Approved Manufacturer Finder, 3 find past prices with Procurement Intelligence Hub, 4 track price changes with Cost KPI, 5 see all spend with Control Tower.">
@@ -36,7 +52,7 @@ Every tool below started as a real problem on my desk. The code stays private be
 
 **What I built:** An offline search app (Python, Streamlit, fuzzy and TF-IDF matching) over the full warehouse item list. It understands abbreviations, part numbers, spelling mistakes and everyday wording: "zip ties" finds "cable ties". I packaged it as a Windows app so anyone can run it.
 
-**Result:** The team now reaches for it before the ERP's search. Backed by an automated test suite.
+**Result:** Now the first place to look before ordering, ahead of the ERP's own search. Backed by an automated test suite.
 
 </details>
 
@@ -92,13 +108,13 @@ Search understands trade abbreviations, misspellings, part numbers and specs (wi
 <br>
 
 <p align="center">
-  <img src="./assets/readme/section-career.svg" width="100%" alt="LN 02: Career, 2011 to today">
+  <img src="./assets/readme/section-career.svg" width="100%" alt="LN 03: Career, 2011 to today">
 </p>
 
 **Procurement Engineer** · *May 2026 – present* · data center construction, Virginia
 - Buy electrical materials and equipment for a hyperscale data center build: RFQs, quote evaluation (price, lead time, technical compliance), POs, change orders, delivery follow-up and returns.
 - Work with site, engineering and vendors on shortages, substitutions and delivery risks. Reconcile vendor invoices against what was actually delivered.
-- Built the five tools above on my own initiative, tested and documented them, and shared them with the team.
+- Designed, built and maintain the five tools above on my own initiative, with automated tests and documentation.
 
 **Project Finance & Investments Manager · GASCO** · *2018 – 2025* · Egypt
 - Built NPV/IRR models for go/no-go decisions on pipeline and compression-station investments.
@@ -106,24 +122,9 @@ Search understands trade abbreviations, misspellings, part numbers and specs (wi
 
 **Procurement Lead · GASCO** · *2011 – 2017* · Egypt
 - Ran the international tender for a SCADA control system: 2 control centers, a ~7,000 km gas grid, 8 bidders. Negotiated the award down to $5.0M, saving about $150K.
-- Handled 50+ purchase orders at a time for energy-infrastructure packages: RFQs, RFPs, formal tenders, contracts. Managed 2 team members.
+- Handled 50+ purchase orders at a time for energy-infrastructure packages: RFQs, RFPs, formal tenders, contracts. Managed 2 direct reports.
 
-**Education & credentials:** M.S. Artificial Intelligence, University of Maryland (GPA 3.91, Dec 2026) · MBA, Arab Academy for Science & Technology · B.S. Information Engineering & Technology, German University in Cairo · PMP · AWS Certified Machine Learning – Specialty · EIT (Maryland) · McKinsey Forward Program
-
-<br>
-
-<p align="center">
-  <img src="./assets/readme/section-projects.svg" width="100%" alt="LN 03: Open-source AI projects">
-</p>
-
-| Project | What it does | Proof |
-|---|---|---|
-| **[AI Operations Agent](https://github.com/moatazsaad/ai-operations-automation-agent)** | Ask procurement questions in plain English (supplier spend, late POs, low stock) and get answers from PostgreSQL. Slack bot and web app. Reports run only after a person approves. | [Live demo](https://aiops.moatazai.com) · FastAPI · AWS · approval gate |
-| **[Legal AI Assistant](https://github.com/moatazsaad/legal-ai-assistant)** | Answers questions about contract clauses using retrieval (RAG). | Recall@3 **0.95**, MRR@5 **0.925** · Docker · AWS EC2 + GKE |
-| **[Weather Text Transformer](https://github.com/moatazsaad/weather-text-transformer)** | Keras Transformer encoder-decoder that writes the next-day forecast from 24 hours of weather data. | Beats naive baselines on cloud category (48% vs 44%) · honest about where it doesn't |
-| **[TerpLoad](https://github.com/moatazsaad/msml641-project)** | Team project (3 people). I owned product: user research, data requirements, test plan. | Audited AI-generated labels, fixed **493**, retrained DistilBERT |
-| **[Market Intelligence AI](https://github.com/moatazsaad/autonomous-market-competitive-intelligence-ai-system)** | Multi-agent system (CrewAI) that researches a market and its competitors and writes the report. | RAG + SQL memory |
-| **[NYC 311 Rodent Analysis](https://github.com/moatazsaad/nyc-311-rodent-analysis)** | Team analysis and prediction of NYC rodent complaints, 2021–2025, from NYC Open Data. | Python · pandas · scikit-learn |
+**Education & credentials:** M.S. Artificial Intelligence, University of Maryland (GPA 3.91, completed Dec 2026) · MBA, Arab Academy for Science & Technology · B.S. Information Engineering & Technology, German University in Cairo · PMP · AWS Certified Machine Learning – Specialty · EIT (Maryland) · McKinsey Forward Program
 
 <br>
 
