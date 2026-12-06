@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Moataz Saadeldin, M.S. in Artificial Intelligence and Procurement Engineer. I build AI systems: agents, RAG, Transformers and computer vision, backed by 14+ years in procurement and project finance. Career: Procurement Lead at GASCO 2011–2017, Project Finance Manager at GASCO 2018–2025, Procurement Engineer in data center construction since 2026, M.S. Artificial Intelligence at the University of Maryland.">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Moataz Saadeldin, Procurement Engineer with an M.S. in Artificial Intelligence. 14+ years in procurement and project finance, from natural gas to data centers. I build AI systems: agents, RAG and Transformer models. Career: Procurement Lead at GASCO 2011–2017, Project Finance Manager at GASCO 2018–2025, Procurement Engineer in data center construction since 2026, M.S. Artificial Intelligence at the University of Maryland.">
 </p>
 
 <p align="center">
@@ -8,34 +8,18 @@
   <a href="https://aiops.moatazai.com"><img src="https://img.shields.io/badge/Live_demo-AI_Ops_Agent-2DD4BF?style=for-the-badge&logo=rocket&logoColor=0B1220" alt="Live demo of the AI Operations Agent"></a>
 </p>
 
-I build AI systems: agents that call tools, retrieval (RAG) with measured accuracy, Transformer models, computer vision and NLP. Then I put them to work on real problems, in production style, with tests, evaluation and deployment.
+I buy electrical materials and equipment for a hyperscale data center project. Before that I spent 14 years at GASCO, Egypt's natural gas company: 7 years running procurement, then 7 years in project finance.
 
-I completed an **M.S. in Artificial Intelligence at the University of Maryland with a 3.91 GPA**, while working full-time. Before AI, I spent 14 years at GASCO, Egypt's natural gas company: 7 years running procurement, then 7 years in project finance. Today I buy electrical materials and equipment for a hyperscale data center project, and I build AI and data tools for that work on my own initiative.
+I also build AI. When a step in my work is slow or error-prone, I design and build a tool for it, on my own initiative: five so far, from smart search to private LLM document extraction. I completed an **M.S. in Artificial Intelligence at the University of Maryland with a 3.91 GPA** while working full-time, and my open-source projects cover agents, retrieval (RAG) with measured accuracy, Transformer models, computer vision and NLP.
 
 <p align="center">
-  <img src="./assets/readme/stats.svg" width="100%" alt="14+ years in procurement and project finance. 5 AI and data tools I designed and built at work. 3 open-source AI projects with measured results. 3.91 GPA, M.S. AI at UMD, completed while working full-time.">
+  <img src="./assets/readme/stats.svg" width="100%" alt="14+ years in procurement and project finance. 5 AI and data tools I designed and built at work. 3 open-source AI projects with measured results. 3.91 GPA, M.S. AI at UMD, earned while working full-time.">
 </p>
 
 <br>
 
 <p align="center">
-  <img src="./assets/readme/section-projects.svg" width="100%" alt="LN 01: What I build with AI">
-</p>
-
-| What I can build | Proof you can open |
-|---|---|
-| **AI agents with tool use** | **[AI Operations Agent](https://github.com/moatazsaad/ai-operations-automation-agent):** an agent (OpenAI Agents SDK, open-weight gpt-oss-20b) answers questions by calling SQL tools over MCP, so every number comes from the database, never the model. Slack bot, Next.js dashboard, human approval before any report is sent. Tested in CI. [Live demo](https://aiops.moatazai.com) |
-| **RAG with measured retrieval** | **[Legal AI Assistant](https://github.com/moatazsaad/legal-ai-assistant):** semantic search over contract clauses, then an answer written only from them. **Recall@3 0.95, MRR@5 0.925**, reproduced from a clean install. Docker, Kubernetes on GKE, AWS EC2 |
-| **Transformers, from the inside** | **[Weather Text Transformer](https://github.com/moatazsaad/weather-text-transformer):** encoder-decoder with self- and cross-attention that writes tomorrow's forecast as a sentence, compared honestly against naive baselines (it wins on cloud conditions, not on temperature) |
-| **NLP fine-tuning and data quality** | **[TerpLoad](https://github.com/moatazsaad/msml641-project)** (co-built; I owned the product side): audited AI-generated training labels, corrected **493**, retrained DistilBERT for course-workload prediction |
-| **Computer vision** | **[Face Verification](https://github.com/moatazsaad/face-verification)** (co-built): InsightFace embeddings, threshold calibration, CLI, Docker, load testing. Plus [brain tumor segmentation](https://github.com/moatazsaad/data-science-projects/tree/main/Brain%20Tumor%20Detection%20and%20Segmentation) and [chest X-ray classification](https://github.com/moatazsaad/data-science-projects/tree/main/Chest%20X-Ray%20Disease%20Classification) |
-| **Private, local LLMs** | Open-weight models run on my own machine through Ollama, so sensitive documents never leave it (used in my work tools below) |
-| **Time series and classical ML** | [ARIMA / SARIMAX](https://github.com/moatazsaad/data-science-projects/tree/main/Revenue%20Forecasting%20ARIMA-SARIMA-SARIMAX), [Prophet](https://github.com/moatazsaad/data-science-projects/tree/main/Prophet%20Time%20Series%20Forecasting), [LSTM](https://github.com/moatazsaad/data-science-projects/tree/main/Sunspots%20Prediction%20Using%20LSTM%20Model), [customer segmentation](https://github.com/moatazsaad/customer-segmentation-recommendation). More in [data-science-projects](https://github.com/moatazsaad/data-science-projects) and [llm-engineering-projects](https://github.com/moatazsaad/llm-engineering-projects) |
-
-<br>
-
-<p align="center">
-  <img src="./assets/readme/section-work.svg" width="100%" alt="LN 02: Built at work">
+  <img src="./assets/readme/section-work.svg" width="100%" alt="LN 01: Built at work">
 </p>
 
 I designed, built and maintain these on my own initiative, alongside my day job. Each started as a real problem on my desk. The code stays private because it runs on company data, but here is what each one does and why I built it.
@@ -104,6 +88,22 @@ Search understands trade abbreviations, misspellings, part numbers and specs (wi
 **What I built:** A Power BI report connected to the ERP REST API (paged API calls in Power Query). A star-schema model with DAX measures shows POs sent this week, month-to-date spend, top vendors, spend by cost code, PO trend, and a site map. One refresh updates everything. I validated vendor spend against the ERP and added checks for duplicate and missing POs.
 
 </details>
+
+<br>
+
+<p align="center">
+  <img src="./assets/readme/section-projects.svg" width="100%" alt="LN 02: What I build with AI">
+</p>
+
+| What I can build | Proof you can open |
+|---|---|
+| **AI agents with tool use** | **[AI Operations Agent](https://github.com/moatazsaad/ai-operations-automation-agent):** an agent (OpenAI Agents SDK, open-weight gpt-oss-20b) answers questions by calling SQL tools over MCP, so every number comes from the database, never the model. Slack bot, Next.js dashboard, human approval before any report is sent. Tested in CI. [Live demo](https://aiops.moatazai.com) |
+| **RAG with measured retrieval** | **[Legal AI Assistant](https://github.com/moatazsaad/legal-ai-assistant):** semantic search over contract clauses, then an answer written only from them. **Recall@3 0.95, MRR@5 0.925**, reproduced from a clean install. Docker, Kubernetes on GKE, AWS EC2 |
+| **Transformers, from the inside** | **[Weather Text Transformer](https://github.com/moatazsaad/weather-text-transformer):** encoder-decoder with self- and cross-attention that writes tomorrow's forecast as a sentence, compared honestly against naive baselines (it wins on cloud conditions, not on temperature) |
+| **NLP fine-tuning and data quality** | **[TerpLoad](https://github.com/moatazsaad/msml641-project)** (co-built; I owned the product side): audited AI-generated training labels, corrected **493**, retrained DistilBERT for course-workload prediction |
+| **Computer vision** | **[Face Verification](https://github.com/moatazsaad/face-verification)** (co-built): InsightFace embeddings, threshold calibration, CLI, Docker, load testing. Plus [brain tumor segmentation](https://github.com/moatazsaad/data-science-projects/tree/main/Brain%20Tumor%20Detection%20and%20Segmentation) and [chest X-ray classification](https://github.com/moatazsaad/data-science-projects/tree/main/Chest%20X-Ray%20Disease%20Classification) |
+| **Private, local LLMs** | Open-weight models run on my own machine through Ollama, so sensitive documents never leave it (used in the Approved Manufacturer Finder above) |
+| **Time series and classical ML** | [ARIMA / SARIMAX](https://github.com/moatazsaad/data-science-projects/tree/main/Revenue%20Forecasting%20ARIMA-SARIMA-SARIMAX), [Prophet](https://github.com/moatazsaad/data-science-projects/tree/main/Prophet%20Time%20Series%20Forecasting), [LSTM](https://github.com/moatazsaad/data-science-projects/tree/main/Sunspots%20Prediction%20Using%20LSTM%20Model), [customer segmentation](https://github.com/moatazsaad/customer-segmentation-recommendation). More in [data-science-projects](https://github.com/moatazsaad/data-science-projects) and [llm-engineering-projects](https://github.com/moatazsaad/llm-engineering-projects) |
 
 <br>
 
