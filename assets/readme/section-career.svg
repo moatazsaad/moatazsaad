@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="t">
+  <title id="t">Career</title>
+  <rect width="1200" height="120" rx="20" fill="#0B1220"/>
+  <text x="56" y="74" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="700" fill="#F5A524">LN 02</text>
+  <text x="150" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#F3F5F9">Career</text>
+  <text x="1144" y="74" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#8B97AD" text-anchor="end">2011 → today</text>
+</svg>

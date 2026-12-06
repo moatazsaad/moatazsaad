@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="t d">
+  <title id="t">Key numbers</title>
+  <desc id="d">14+ years in procurement and project finance. 5 tools built for my team alongside my day job. 3 open-source AI projects with measured results. 3.91 GPA in the M.S. AI at UMD while working full-time.</desc>
+  <rect width="1200" height="200" rx="22" fill="#0B1220"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <g transform="translate(56 0)"><text y="92" font-size="58" font-weight="700" fill="#F5A524">14+</text><text y="132" font-size="21" fill="#F3F5F9">years in procurement</text><text y="160" font-size="21" fill="#8B97AD">and project finance</text></g>
+    <path d="M318 44 V156" stroke="#26344F" stroke-width="2"/>
+    <g transform="translate(346 0)"><text y="92" font-size="58" font-weight="700" fill="#F5A524">5</text><text y="132" font-size="21" fill="#F3F5F9">tools built for my team</text><text y="160" font-size="21" fill="#8B97AD">alongside my day job</text></g>
+    <path d="M608 44 V156" stroke="#26344F" stroke-width="2"/>
+    <g transform="translate(636 0)"><text y="92" font-size="58" font-weight="700" fill="#2DD4BF">3</text><text y="132" font-size="21" fill="#F3F5F9">open-source AI projects</text><text y="160" font-size="21" fill="#8B97AD">with measured results</text></g>
+    <path d="M898 44 V156" stroke="#26344F" stroke-width="2"/>
+    <g transform="translate(926 0)"><text y="92" font-size="58" font-weight="700" fill="#2DD4BF">3.91</text><text y="132" font-size="21" fill="#F3F5F9">GPA, M.S. AI at UMD</text><text y="160" font-size="21" fill="#8B97AD">while working full-time</text></g>
+  </g>
+</svg>

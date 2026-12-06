@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+  <title id="t">Moataz Saadeldin, Procurement Engineer and AI tool builder</title>
+  <desc id="d">14+ years in procurement and project finance, from natural gas to data centers. Career shown as purchase order line items: Procurement Lead at GASCO 2011 to 2017, Project Finance Manager at GASCO 2018 to 2025, Procurement Engineer in data center construction since 2026, M.S. Artificial Intelligence at UMD.</desc>
+  <rect width="1200" height="420" rx="26" fill="#0B1220"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="84" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" letter-spacing="2" fill="#F5A524">PROCUREMENT ENGINEER · AI TOOL BUILDER</text>
+    <text x="54" y="156" font-size="62" font-weight="700" fill="#F3F5F9">Moataz Saadeldin</text>
+    <text x="56" y="212" font-size="25" fill="#C9D2E3">14+ years in procurement and project finance,</text>
+    <text x="56" y="246" font-size="25" fill="#C9D2E3">from natural gas to data centers. I build AI</text>
+    <text x="56" y="280" font-size="25" fill="#C9D2E3">and data tools for my procurement team.</text>
+    <text x="56" y="336" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#8B97AD">M.S. AI (UMD) · MBA · PMP · EIT · AWS ML Specialty</text>
+    <g transform="translate(56 362)">
+      <circle cx="6" cy="0" r="6" fill="#F5A524"/>
+      <path d="M18 0 H368" stroke="#F5A524" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+      <circle cx="380" cy="0" r="6" fill="#2DD4BF"/>
+      <text x="0" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" fill="#8B97AD">natural gas · Egypt</text>
+      <text x="386" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" fill="#8B97AD" text-anchor="end">data centers · USA</text>
+    </g>
+  </g>
+  <g id="po" transform="translate(684 44)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="460" height="332" rx="16" fill="#111A2E" stroke="#26344F" stroke-width="2"/>
+    <text x="24" y="40" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="17" font-weight="700" fill="#F5A524">CAREER P.O. #2011-2026</text>
+    <text x="436" y="40" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" fill="#8B97AD" text-anchor="end">REV. 14</text>
+    <path d="M24 58 H436" stroke="#26344F" stroke-width="2"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="15" fill="#5E6B84"><text x="24" y="82">LN</text><text x="68" y="82">DESCRIPTION</text><text x="436" y="82" text-anchor="end">YEARS</text></g>
+    <g transform="translate(0 112)">
+      <text x="24" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#5E6B84">01</text>
+      <text x="68" y="0" font-size="20" font-weight="600" fill="#F3F5F9">Procurement Lead</text>
+      <text x="68" y="22" font-size="16" fill="#8B97AD">GASCO · natural gas, Egypt</text>
+      <text x="436" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#C9D2E3" text-anchor="end">2011–17</text>
+    </g>
+    <g transform="translate(0 162)">
+      <text x="24" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#5E6B84">02</text>
+      <text x="68" y="0" font-size="20" font-weight="600" fill="#F3F5F9">Project Finance Manager</text>
+      <text x="68" y="22" font-size="16" fill="#8B97AD">GASCO · investments &amp; tariffs</text>
+      <text x="436" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#C9D2E3" text-anchor="end">2018–25</text>
+    </g>
+    <g transform="translate(0 212)">
+      <text x="24" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#5E6B84">03</text>
+      <text x="68" y="0" font-size="20" font-weight="600" fill="#F3F5F9">Procurement Engineer</text>
+      <text x="68" y="22" font-size="16" fill="#8B97AD">data center construction · USA</text>
+      <text x="436" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#2DD4BF" text-anchor="end">2026–</text>
+    </g>
+    <g transform="translate(0 262)">
+      <text x="24" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#5E6B84">04</text>
+      <text x="68" y="0" font-size="20" font-weight="600" fill="#F3F5F9">M.S. Artificial Intelligence</text>
+      <text x="68" y="22" font-size="16" fill="#8B97AD">University of Maryland · GPA 3.91</text>
+      <text x="436" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#2DD4BF" text-anchor="end">2026</text>
+    </g>
+    <path d="M24 290 H436" stroke="#26344F" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="24" y="318" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="17" font-weight="700" fill="#8B97AD">TOTAL EXPERIENCE</text>
+    <text x="436" y="318" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#F5A524" text-anchor="end">14+ YRS</text>
+  </g>
+</svg>
