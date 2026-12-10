@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/moataz-saadeldin-788485166"><img src="https://img.shields.io/badge/LinkedIn-Moataz_Saadeldin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://moatazai.com"><img src="https://img.shields.io/badge/Portfolio-moatazai.com-0B1220?style=for-the-badge&logo=googlechrome&logoColor=F5A524" alt="Portfolio website"></a>
   <a href="https://aiops.moatazai.com"><img src="https://img.shields.io/badge/Live_demo-AI_Ops_Agent-2DD4BF?style=for-the-badge&logo=rocket&logoColor=0B1220" alt="Live demo of the AI Operations Agent"></a>
 </p>
 
@@ -19,7 +18,7 @@ I also build AI. When a step in my work is slow or error-prone, I design and bui
 <br>
 
 <p align="center">
-  <img src="./assets/readme/section-work.svg" width="100%" alt="LN 01: Built at work">
+  <img src="./assets/readme/section-work.svg" width="100%" alt="Built at work">
 </p>
 
 I designed, built and maintain these on my own initiative, alongside my day job. Each started as a real problem on my desk. The code stays private because it runs on company data, but here is what each one does and why I built it.
@@ -92,7 +91,7 @@ Search understands trade abbreviations, misspellings, part numbers and specs (wi
 <br>
 
 <p align="center">
-  <img src="./assets/readme/section-projects.svg" width="100%" alt="LN 02: What I build with AI">
+  <img src="./assets/readme/section-projects.svg" width="100%" alt="What I build with AI">
 </p>
 
 | What I can build | Proof you can open |
@@ -108,7 +107,7 @@ Search understands trade abbreviations, misspellings, part numbers and specs (wi
 <br>
 
 <p align="center">
-  <img src="./assets/readme/section-career.svg" width="100%" alt="LN 03: Career, 2011 to today">
+  <img src="./assets/readme/section-career.svg" width="100%" alt="Career, 2011 to today">
 </p>
 
 **Procurement Engineer** · *May 2026 – present* · data center construction, Virginia
@@ -129,7 +128,7 @@ Search understands trade abbreviations, misspellings, part numbers and specs (wi
 <br>
 
 <p align="center">
-  <img src="./assets/readme/section-toolbox.svg" width="100%" alt="LN 04: Toolbox">
+  <img src="./assets/readme/section-toolbox.svg" width="100%" alt="Toolbox">
 </p>
 
 <p align="center">
