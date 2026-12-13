@@ -1,49 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
-  <title id="t">Moataz Saadeldin, Procurement Engineer with an M.S. in Artificial Intelligence</title>
-  <desc id="d">14+ years in procurement and project finance, from natural gas to data centers. I build AI systems: agents, RAG and Transformer models. Career: Procurement Lead at GASCO 2011 to 2017, Project Finance Manager at GASCO 2018 to 2025, Procurement Engineer in data center construction since 2026, M.S. Artificial Intelligence at UMD, completed 2026.</desc>
-  <rect width="1200" height="420" rx="26" fill="#0B1220"/>
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="56" y="84" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" letter-spacing="2" fill="#F5A524">PROCUREMENT ENGINEER · M.S. IN AI</text>
-    <text x="54" y="156" font-size="62" font-weight="700" fill="#F3F5F9">Moataz Saadeldin</text>
-    <text x="56" y="212" font-size="25" fill="#C9D2E3">14+ years in procurement and project finance,</text>
-    <text x="56" y="246" font-size="25" fill="#C9D2E3">from natural gas to data centers. I build AI</text>
-    <text x="56" y="280" font-size="25" fill="#C9D2E3">systems: agents, RAG and Transformer models.</text>
-    <text x="56" y="336" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#8B97AD">M.S. AI (UMD) · MBA · PMP · EIT · AWS ML Specialty</text>
-    <g transform="translate(56 362)">
-      <circle cx="6" cy="0" r="6" fill="#F5A524"/>
-      <path d="M18 0 H368" stroke="#F5A524" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
-      <circle cx="380" cy="0" r="6" fill="#2DD4BF"/>
-      <text x="0" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" fill="#8B97AD">natural gas · Egypt</text>
-      <text x="386" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" fill="#8B97AD" text-anchor="end">data centers · USA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Moataz Saadeldin | Strategic sourcing and applied AI</title>
+  <desc id="desc">Electrical supply lines connect three data center racks. Data center procurement, project finance and AI engineering.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#365370"/></pattern>
+    <pattern id="units" x="8" width="64" height="17" patternUnits="userSpaceOnUse">
+      <rect width="64" height="14" rx="3" fill="#193450"/>
+      <path d="M7 7h27" stroke="#7292ab" stroke-width="2"/>
+      <circle cx="54" cy="7" r="2.5" fill="#52e5cd"/>
+    </pattern>
+    <g id="rack">
+      <rect width="80" height="187" rx="7" fill="#0b182c" stroke="#70a3c2" stroke-width="2"/>
+      <rect x="8" y="17" width="64" height="153" fill="url(#units)"/>
+      <path d="M11 9h19" stroke="#ffbb58" stroke-width="3"/>
     </g>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="#0b182c"/>
+  <rect x="730" width="454" height="300" fill="url(#grid)"/>
+  <g fill="none" stroke-width="3">
+    <path d="M780 29h284l40 40v23M900 29v60M1002 29v60" stroke="#52e5cd"/>
+    <path d="M900 236v34h251M1002 236v34M1104 236v34" stroke="#ffbb58"/>
   </g>
-  <g id="po" transform="translate(684 44)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <rect width="460" height="332" rx="16" fill="#111A2E" stroke="#26344F" stroke-width="2"/>
-    <text x="24" y="40" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="17" font-weight="700" fill="#F5A524">CAREER · 2011–2026</text>
-    <path d="M24 58 H436" stroke="#26344F" stroke-width="2"/>
-    <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="15" fill="#5E6B84"><text x="24" y="82">DESCRIPTION</text><text x="436" y="82" text-anchor="end">YEARS</text></g>
-    <g transform="translate(0 112)">
-      <text x="24" y="0" font-size="20" font-weight="600" fill="#F3F5F9">Procurement Lead</text>
-      <text x="24" y="22" font-size="16" fill="#8B97AD">GASCO · natural gas, Egypt</text>
-      <text x="436" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#C9D2E3" text-anchor="end">2011–17</text>
-    </g>
-    <g transform="translate(0 162)">
-      <text x="24" y="0" font-size="20" font-weight="600" fill="#F3F5F9">Project Finance Manager</text>
-      <text x="24" y="22" font-size="16" fill="#8B97AD">GASCO · investments &amp; tariffs</text>
-      <text x="436" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#C9D2E3" text-anchor="end">2018–25</text>
-    </g>
-    <g transform="translate(0 212)">
-      <text x="24" y="0" font-size="20" font-weight="600" fill="#F3F5F9">Procurement Engineer</text>
-      <text x="24" y="22" font-size="16" fill="#8B97AD">data center construction · USA</text>
-      <text x="436" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#2DD4BF" text-anchor="end">2026–</text>
-    </g>
-    <g transform="translate(0 262)">
-      <text x="24" y="0" font-size="20" font-weight="600" fill="#F3F5F9">M.S. Artificial Intelligence</text>
-      <text x="24" y="22" font-size="16" fill="#8B97AD">University of Maryland · GPA 3.91 · completed</text>
-      <text x="436" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#2DD4BF" text-anchor="end">2026</text>
-    </g>
-    <path d="M24 290 H436" stroke="#26344F" stroke-width="2" stroke-dasharray="6 6"/>
-    <text x="24" y="318" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="17" font-weight="700" fill="#8B97AD">TOTAL EXPERIENCE</text>
-    <text x="436" y="318" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#F5A524" text-anchor="end">14+ YRS</text>
+  <use href="#rack" x="860" y="56"/><use href="#rack" x="962" y="56"/><use href="#rack" x="1064" y="56"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="52" y="66" font-size="21" letter-spacing="3" fill="#52e5cd" font-weight="700">STRATEGIC SOURCING  /  APPLIED AI</text>
+    <text x="48" y="155" font-size="78" font-weight="700" fill="#f6f9ff">Moataz Saadeldin</text>
+    <text x="52" y="211" font-size="31" fill="#d2e0f0">Data center procurement and AI engineering</text>
+    <path d="M52 253h42" stroke="#ffbb58" stroke-width="4"/>
+    <text x="111" y="261" font-size="22" fill="#b3c6da">MBA  ·  PMP  ·  EIT  ·  AWS Machine Learning Specialty</text>
   </g>
 </svg>
